@@ -40,6 +40,7 @@ This helps me build confidence and real understanding over time.
 ## 📂 Projects
 - 🐍 **Snake Game (Python + Pygame + OpenCV)**  
   Hand-controlled snake game with continuous improvements such as speed control, gameplay tuning, and feature additions.
+- Advance Solar Tracking (first hardware project)
 
 *(More projects will be added as I continue learning)*
 
